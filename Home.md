@@ -52,8 +52,6 @@ defined('SG_INDEX') or die();
 For example you can customize the `SimpleGallery` app class there:
 
 ```php
-<?php
-
 class MySimpleGallery extends SimpleGallery {
     /**
      * (non-PHPdoc)
