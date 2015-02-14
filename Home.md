@@ -15,7 +15,7 @@ class MySimpleGalleryClass extends SimpleGallery {
      * @see SimpleGallery::getTempDirectory()
      */
     public function getTempDirectory() {
-        return '/path/to/my/custom/temp/dir';
+        return '/path/to/my/custom/temp/dir/';
     }
 }
 ```
@@ -60,7 +60,7 @@ class MySimpleGallery extends SimpleGallery {
      * @see SimpleGallery::getTempDirectory()
      */
     public function getTempDirectory() {
-        return '/path/to/my/custom/temp/dir';
+        return '/path/to/my/custom/temp/dir/';
     }
 }
 
